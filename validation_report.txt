@@ -1,0 +1,365 @@
+=====================================================================================
+SCATSAT FOUR-DAY DATA VALIDATION REPORT
+=====================================================================================
+
+=====================================================================================
+FILE: S1L2WSC20201001_25.nc
+Product date: 01-Oct-2020
+Dimensions: {'latitude': 719, 'longitude': 1440, 'day': 1}
+
+GRID VALIDATION
+Reference grid established.
+Latitude spacing: [0.25]
+Longitude spacing: [0.25]
+
+MEASUREMENT VALIDATION
+
+Variable: zonal_wind
+Units: m/s
+Total cells: 1035360
+Valid cells: 660305
+Missing/non-finite cells: 375055
+Valid percentage: 63.775
+Minimum: -26.964046478271484
+Maximum: 23.34832000732422
+Mean: -0.19395333655501515
+
+Variable: zonal_wind_error
+Units: Normalized
+Total cells: 1035360
+Valid cells: 660305
+Missing/non-finite cells: 375055
+Valid percentage: 63.775
+Minimum: 0.0
+Maximum: 0.0
+Mean: 0.0
+Error values <= 0.3: 660305
+
+Variable: meridional_wind
+Units: m/s
+Total cells: 1035360
+Valid cells: 660305
+Missing/non-finite cells: 375055
+Valid percentage: 63.775
+Minimum: -25.60999870300293
+Maximum: 35.332420349121094
+Mean: 0.21295866450417938
+
+Variable: meridional_wind_error
+Units: Normalized
+Total cells: 1035360
+Valid cells: 660305
+Missing/non-finite cells: 375055
+Valid percentage: 63.775
+Minimum: 0.0
+Maximum: 0.0
+Mean: 0.0
+Error values <= 0.3: 660305
+
+Variable: zonal_wind_stress
+Units: N/m^2
+Total cells: 1035360
+Valid cells: 660305
+Missing/non-finite cells: 375055
+Valid percentage: 63.775
+Minimum: -2.0766433893194702
+Maximum: 1.3276017667283389
+Mean: 0.00813206737605646
+
+Variable: meridional_wind_stress
+Units: N/m^2
+Total cells: 1035360
+Valid cells: 660305
+Missing/non-finite cells: 375055
+Valid percentage: 63.775
+Minimum: -2.045660650123012
+Maximum: 4.3760695193530115
+Mean: 0.007618986489809468
+
+Variable: wind_stress_curl
+Units: N/m^3
+Total cells: 1035360
+Valid cells: 654976
+Missing/non-finite cells: 380384
+Valid percentage: 63.261
+Minimum: -4.406935575407956e-05
+Maximum: 5.851316454525583e-05
+Mean: 3.651368263629965e-08
+
+TIME COORDINATE
+Day value: [7580.]
+Day attributes: {'standard_name': 'day', 'long_name': 'day number', 'units': 'days since 2000-1-0', 'comment': 'Day number since 1-Jan-2000. 1-Jan-2000 is Day number 1.'}
+
+=====================================================================================
+FILE: S1L2WSC20201002_25.nc
+Product date: 02-Oct-2020
+Dimensions: {'latitude': 719, 'longitude': 1440, 'day': 1}
+
+GRID VALIDATION
+Latitude grid matches: True
+Longitude grid matches: True
+Variable names match: True
+Latitude spacing: [0.25]
+Longitude spacing: [0.25]
+
+MEASUREMENT VALIDATION
+
+Variable: zonal_wind
+Units: m/s
+Total cells: 1035360
+Valid cells: 660305
+Missing/non-finite cells: 375055
+Valid percentage: 63.775
+Minimum: -25.592262268066406
+Maximum: 24.700824737548828
+Mean: 0.5832978973846742
+
+Variable: zonal_wind_error
+Units: Normalized
+Total cells: 1035360
+Valid cells: 660305
+Missing/non-finite cells: 375055
+Valid percentage: 63.775
+Minimum: 0.0
+Maximum: 0.0
+Mean: 0.0
+Error values <= 0.3: 660305
+
+Variable: meridional_wind
+Units: m/s
+Total cells: 1035360
+Valid cells: 660305
+Missing/non-finite cells: 375055
+Valid percentage: 63.775
+Minimum: -27.413169860839844
+Maximum: 26.243457794189453
+Mean: 0.31882567989808225
+
+Variable: meridional_wind_error
+Units: Normalized
+Total cells: 1035360
+Valid cells: 660305
+Missing/non-finite cells: 375055
+Valid percentage: 63.775
+Minimum: 0.0
+Maximum: 0.0
+Mean: 0.0
+Error values <= 0.3: 660305
+
+Variable: zonal_wind_stress
+Units: N/m^2
+Total cells: 1035360
+Valid cells: 660305
+Missing/non-finite cells: 375055
+Valid percentage: 63.775
+Minimum: -2.088671456651409
+Maximum: 1.543004587927915
+Mean: 0.03173582863656863
+
+Variable: meridional_wind_stress
+Units: N/m^2
+Total cells: 1035360
+Valid cells: 660305
+Missing/non-finite cells: 375055
+Valid percentage: 63.775
+Minimum: -2.08459084804382
+Maximum: 1.9319854301939154
+Mean: 0.006080569606141212
+
+Variable: wind_stress_curl
+Units: N/m^3
+Total cells: 1035360
+Valid cells: 654976
+Missing/non-finite cells: 380384
+Valid percentage: 63.261
+Minimum: -2.117650267076799e-05
+Maximum: 3.4693405279778726e-05
+Mean: 2.2972786780446722e-08
+
+TIME COORDINATE
+Day value: [7581.]
+Day attributes: {'standard_name': 'day', 'long_name': 'day number', 'units': 'days since 2000-1-0', 'comment': 'Day number since 1-Jan-2000. 1-Jan-2000 is Day number 1.'}
+
+=====================================================================================
+FILE: S1L2WSC20201003_25.nc
+Product date: 03-Oct-2020
+Dimensions: {'latitude': 719, 'longitude': 1440, 'day': 1}
+
+GRID VALIDATION
+Latitude grid matches: True
+Longitude grid matches: True
+Variable names match: True
+Latitude spacing: [0.25]
+Longitude spacing: [0.25]
+
+MEASUREMENT VALIDATION
+
+Variable: zonal_wind
+Units: m/s
+Total cells: 1035360
+Valid cells: 660305
+Missing/non-finite cells: 375055
+Valid percentage: 63.775
+Minimum: -22.04837417602539
+Maximum: 24.299280166625977
+Mean: 0.7307902894097204
+
+Variable: zonal_wind_error
+Units: Normalized
+Total cells: 1035360
+Valid cells: 660305
+Missing/non-finite cells: 375055
+Valid percentage: 63.775
+Minimum: 0.0
+Maximum: 0.0
+Mean: 0.0
+Error values <= 0.3: 660305
+
+Variable: meridional_wind
+Units: m/s
+Total cells: 1035360
+Valid cells: 660305
+Missing/non-finite cells: 375055
+Valid percentage: 63.775
+Minimum: -27.337459564208984
+Maximum: 19.45281410217285
+Mean: 0.09437152633164951
+
+Variable: meridional_wind_error
+Units: Normalized
+Total cells: 1035360
+Valid cells: 660305
+Missing/non-finite cells: 375055
+Valid percentage: 63.775
+Minimum: 0.0
+Maximum: 0.0
+Mean: 0.0
+Error values <= 0.3: 660305
+
+Variable: zonal_wind_stress
+Units: N/m^2
+Total cells: 1035360
+Valid cells: 660305
+Missing/non-finite cells: 375055
+Valid percentage: 63.775
+Minimum: -1.1971304784523469
+Maximum: 1.5549879158726392
+Mean: 0.03280368975876671
+
+Variable: meridional_wind_stress
+Units: N/m^2
+Total cells: 1035360
+Valid cells: 660305
+Missing/non-finite cells: 375055
+Valid percentage: 63.775
+Minimum: -2.033373732669432
+Maximum: 0.992025241461088
+Mean: -0.003778950607818531
+
+Variable: wind_stress_curl
+Units: N/m^3
+Total cells: 1035360
+Valid cells: 654976
+Missing/non-finite cells: 380384
+Valid percentage: 63.261
+Minimum: -1.872297087603083e-05
+Maximum: 2.4668861104183945e-05
+Mean: 1.3102952744399678e-08
+
+TIME COORDINATE
+Day value: [7582.]
+Day attributes: {'standard_name': 'day', 'long_name': 'day number', 'units': 'days since 2000-1-0', 'comment': 'Day number since 1-Jan-2000. 1-Jan-2000 is Day number 1.'}
+
+=====================================================================================
+FILE: S1L2WSC20201004_25.nc
+Product date: 04-Oct-2020
+Dimensions: {'latitude': 719, 'longitude': 1440, 'day': 1}
+
+GRID VALIDATION
+Latitude grid matches: True
+Longitude grid matches: True
+Variable names match: True
+Latitude spacing: [0.25]
+Longitude spacing: [0.25]
+
+MEASUREMENT VALIDATION
+
+Variable: zonal_wind
+Units: m/s
+Total cells: 1035360
+Valid cells: 660305
+Missing/non-finite cells: 375055
+Valid percentage: 63.775
+Minimum: -55.333614349365234
+Maximum: 26.394775390625
+Mean: 0.02934224954854946
+
+Variable: zonal_wind_error
+Units: Normalized
+Total cells: 1035360
+Valid cells: 660305
+Missing/non-finite cells: 375055
+Valid percentage: 63.775
+Minimum: 0.0
+Maximum: 0.0
+Mean: 0.0
+Error values <= 0.3: 660305
+
+Variable: meridional_wind
+Units: m/s
+Total cells: 1035360
+Valid cells: 660305
+Missing/non-finite cells: 375055
+Valid percentage: 63.775
+Minimum: -32.55658721923828
+Maximum: 23.53045082092285
+Mean: -0.10737360514865235
+
+Variable: meridional_wind_error
+Units: Normalized
+Total cells: 1035360
+Valid cells: 660305
+Missing/non-finite cells: 375055
+Valid percentage: 63.775
+Minimum: 0.0
+Maximum: 0.0
+Mean: 0.0
+Error values <= 0.3: 660305
+
+Variable: zonal_wind_stress
+Units: N/m^2
+Total cells: 1035360
+Valid cells: 660305
+Missing/non-finite cells: 375055
+Valid percentage: 63.775
+Minimum: -15.118199761791441
+Maximum: 1.8868872642246735
+Mean: -0.0032009424394216146
+
+Variable: meridional_wind_stress
+Units: N/m^2
+Total cells: 1035360
+Valid cells: 660305
+Missing/non-finite cells: 375055
+Valid percentage: 63.775
+Minimum: -4.1640899003224225
+Maximum: 1.7279518068438577
+Mean: -0.0074381394141827175
+
+Variable: wind_stress_curl
+Units: N/m^3
+Total cells: 1035360
+Valid cells: 654976
+Missing/non-finite cells: 380384
+Valid percentage: 63.261
+Minimum: -2.8218043775504573e-05
+Maximum: 0.00013288224905407626
+Mean: 6.557634431882218e-08
+
+TIME COORDINATE
+Day value: [7583.]
+Day attributes: {'standard_name': 'day', 'long_name': 'day number', 'units': 'days since 2000-1-0', 'comment': 'Day number since 1-Jan-2000. 1-Jan-2000 is Day number 1.'}
+
+=====================================================================================
+VALIDATION REPORT COMPLETED
+=====================================================================================

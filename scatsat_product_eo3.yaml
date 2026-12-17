@@ -1,0 +1,49 @@
+
+name: scatsat_ocean_wind_daily_eo3
+
+description: >
+  NRSC NICES SCATSAT daily ocean wind product
+  with 0.25 degree global spatial resolution.
+
+metadata_type: eo3
+
+metadata:
+  product:
+    name: scatsat_ocean_wind_daily_eo3
+
+measurements:
+  - name: zonal_wind
+    dtype: float64
+    units: m/s
+    nodata: -9999
+
+  - name: zonal_wind_error
+    dtype: float64
+    units: Normalized
+    nodata: -9999
+
+  - name: meridional_wind
+    dtype: float64
+    units: m/s
+    nodata: -9999
+
+  - name: meridional_wind_error
+    dtype: float64
+    units: Normalized
+    nodata: -9999
+
+  - name: zonal_wind_stress
+    dtype: float64
+    units: N/m^2
+    nodata: -9999
+
+  - name: meridional_wind_stress
+    dtype: float64
+    units: N/m^2
+    nodata: -9999
+
+  - name: wind_stress_curl
+    dtype: float64
+    units: N/m^3
+    nodata: -9999
+

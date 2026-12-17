@@ -1,0 +1,54 @@
+
+$schema: https://schemas.opendatacube.org/dataset
+id: 6b3d6b31-6a5e-4c9d-8e01-202010010001
+
+label: SCATSAT_WIND_20201001
+
+product:
+  name: scatsat_ocean_wind_daily_eo3
+
+crs: EPSG:4326
+
+grids:
+  default:
+    shape: [719, 1440]
+    transform: [0.25, 0, 0, 0, -0.25, 89.875, 0, 0, 1]
+
+properties:
+  datetime: 2020-10-01T00:00:00Z
+  odc:processing_datetime: 2020-10-29T16:34:29Z
+  odc:file_format: NetCDF
+  eo:platform: SCATSAT
+  eo:instrument: Scatterometer
+
+measurements:
+  zonal_wind:
+    path: C:/nrsc/nices_swsw25_20201001/S1L2WSC20201001_25.nc
+    layer: zonal_wind
+
+  zonal_wind_error:
+    path: C:/nrsc/nices_swsw25_20201001/S1L2WSC20201001_25.nc
+    layer: zonal_wind_error
+
+  meridional_wind:
+    path: C:/nrsc/nices_swsw25_20201001/S1L2WSC20201001_25.nc
+    layer: meridional_wind
+
+  meridional_wind_error:
+    path: C:/nrsc/nices_swsw25_20201001/S1L2WSC20201001_25.nc
+    layer: meridional_wind_error
+
+  zonal_wind_stress:
+    path: C:/nrsc/nices_swsw25_20201001/S1L2WSC20201001_25.nc
+    layer: zonal_wind_stress
+
+  meridional_wind_stress:
+    path: C:/nrsc/nices_swsw25_20201001/S1L2WSC20201001_25.nc
+    layer: meridional_wind_stress
+
+  wind_stress_curl:
+    path: C:/nrsc/nices_swsw25_20201001/S1L2WSC20201001_25.nc
+    layer: wind_stress_curl
+
+lineage:
+  source_datasets: {}

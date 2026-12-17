@@ -1,0 +1,27 @@
+
+id: 88b941d1-73a0-4d64-a931-202010010001
+label: SCATSAT_GeoTIFF_Test_V2_20201001
+
+product:
+  name: scatsat_geotiff_test_v2
+
+properties:
+  datetime: 2020-10-01T00:00:00Z
+  odc:processing_datetime: 2020-10-29T16:34:29Z
+  odc:file_format: GeoTIFF
+
+grid_spatial:
+  projection:
+    spatial_reference: EPSG:4326
+    geo_ref_points:
+      ul: {x: 0.0, y: 89.875}
+      ur: {x: 360.0, y: 89.875}
+      lr: {x: 360.0, y: -89.875}
+      ll: {x: 0.0, y: -89.875}
+
+measurements:
+  - name: zonal_wind
+    path: C:/nrsc/odc_rasters/20201001/zonal_wind.tif
+
+lineage:
+  source_datasets: {}

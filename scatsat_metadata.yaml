@@ -1,0 +1,16 @@
+
+name: scatsat_wind
+description: Metadata type for NRSC NICES SCATSAT daily ocean wind NetCDF products
+dataset:
+  id: [id]
+  label: [label]
+  creation_dt: [creation_dt]
+  sources: [lineage, source_datasets]
+  grid_spatial: [grid_spatial, projection]
+  measurements: [measurements]
+  format: [format]
+  search_fields:
+    product_date:
+      description: SCATSAT product acquisition date
+      offset: [properties, product_date]
+      type: datetime

@@ -1,0 +1,19 @@
+
+name: scatsat_geotiff_test
+description: Temporary test product for validating SCATSAT GeoTIFF loading
+metadata_type: eo3
+
+metadata:
+  product:
+    name: scatsat_geotiff_test
+  default:
+    crs: EPSG:4326
+    resolution:
+      longitude: 0.25
+      latitude: -0.25
+
+measurements:
+  - name: zonal_wind
+    dtype: float64
+    units: m/s
+    nodata: -9999

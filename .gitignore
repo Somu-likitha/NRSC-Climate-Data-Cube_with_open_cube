@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+dist/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.conf
+*.pem
+*.key
+
+# Database and local data
+*.sql
+*.dump
+*.nc
+*.tif
+*.tiff
+*.dat
+*.hea
+
+# Generated project data
+uploads/
+odc_rasters_final/
+metadata_geotiff/
+PRE_WITHOUTMISSING/
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/

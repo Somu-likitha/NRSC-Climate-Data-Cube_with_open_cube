@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata tile="SCATSAT Global WInd Product at 25 km">
+<Abstract xml:space="preserve">Gridded, gap-free two-day moving average Wind fields, Wind
+stress and Wind Stress Curl for Global Ocean have been
+generated at 25km resolution from SCATSAT scatterometer
+wind data products using DIVA interpolation procedures for
+the period of October 2016 - March 2017. Inter-comparison
+of this product with NCEP reanalyses winds with good
+correlation has been observed. Similarly it has been
+validated with good relation and less RMSE with buoys in the
+Indian Ocean.
+</Abstract>
+<MD_Keywords xml:space="preserve">SCATSAT,Wind Velocity, Stress, Stress Curl</MD_Keywords>
+<language>English</language>
+<StartDate xml:space="preserve">17-OCT-2016</StartDate>
+<StopDate xml:space="preserve">till date</StopDate>
+<Geographic_Box xml:space="preserve">90° S - 90° N; 0° E - 360° E(GLOBE)</Geographic_Box>
+<MD_Category xml:space="preserve">Global Ocean</MD_Category>
+<Spatial_Resolution>25KM</Spatial_Resolution>
+<File_Format_Image>PNG</File_Format_Image>
+<File_Format_Data>Netcdf</File_Format_Data>
+<Theme>Weather</Theme>
+<Contact_Information>
+<Contact_Person xml:space="preserve">Group Head, OIBMD/ECSA</Contact_Person>
+<Organisation xml:space="preserve">National Remote Sensing Centre, ISRO</Organisation>
+<Mailing_Address>Balanagar</Mailing_Address>
+<City>Hyderabad</City>
+<Country>India</Country>
+</Contact_Information>
+</metadata>
+

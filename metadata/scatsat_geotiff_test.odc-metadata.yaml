@@ -1,0 +1,28 @@
+
+$schema: https://schemas.opendatacube.org/dataset
+id: 77b941d1-73a0-4d64-a931-202010010001
+label: SCATSAT_GeoTIFF_Test_20201001
+
+product:
+  name: scatsat_geotiff_test
+
+crs: EPSG:4326
+
+grids:
+  default:
+    shape: [719, 1440]
+    transform: [0.25, 0, 0, 0, -0.25, 89.875, 0, 0, 1]
+
+properties:
+  datetime: 2020-10-01T00:00:00Z
+  odc:processing_datetime: 2026-12-15T00:00:00Z
+  odc:file_format: GeoTIFF
+  eo:platform: SCATSAT
+  eo:instrument: Scatterometer
+
+measurements:
+  zonal_wind:
+    path: C:/nrsc/odc_rasters/20201001/zonal_wind.tif
+
+lineage:
+  source_datasets: {}

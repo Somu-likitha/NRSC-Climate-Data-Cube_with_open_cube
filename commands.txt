@@ -1,0 +1,7 @@
+npm run dev 
+frontend
+
+backend
+conda activate odc_env
+cd /d C:\nrsc\backend
+uvicorn app.main:app --app-dir C:\nrsc\backend --host 127.0.0.1 --port 8000 --reload
